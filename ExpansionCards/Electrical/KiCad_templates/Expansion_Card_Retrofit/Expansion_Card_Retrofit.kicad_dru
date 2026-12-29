@@ -1,0 +1,15 @@
+(version 1)
+(rule "Vias under SMD 1"
+	(constraint disallow blind_via)
+	(condition "A.Pad_Type == 'SMD'")
+)
+(rule "Courtyard clearance 1"
+	(constraint courtyard_clearance (min 0.01mm))
+)
+(rule "Minimum clearance 1"
+	(constraint clearance (min 0.001mm))
+)
+(rule "Via style 1"
+	(constraint via_diameter (min 0.001mm) (max 3mm))
+	(constraint hole_size (min 0.001mm) (max 3mm))
+)
