@@ -10,6 +10,6 @@
 	(constraint clearance (min 0.001mm))
 )
 (rule "Via style 1"
-	(constraint via_diameter (min 0.001mm) (max 3mm))
-	(constraint hole_size (min 0.001mm) (max 3mm))
+	(constraint via_diameter (min 0.15mm) (max 6mm))
+	(constraint hole_size (min 0.15mm) (max 6mm))
 )
